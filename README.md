@@ -22,7 +22,7 @@ Or one origin at a time:
 | Hexbound | Pehkui | [hexbound.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hexbound.zip) (67 KB) |
 | Hollow Keeper | Pehkui | [hollow-keeper.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hollow-keeper.zip) (114 KB) |
 | Necromancer | — | [necromancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/necromancer.zip) (51 KB) |
-| Plantera | Origins Legacy: Classes | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (61 KB) |
+| Plantera | Origins Legacy: Classes | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (62 KB) |
 | Shapeshifter | Pehkui | [shapeshifter.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/shapeshifter.zip) (68 KB) |
 | Trickster | — | [trickster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/trickster.zip) (27 KB) |
 
