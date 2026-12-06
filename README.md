@@ -20,7 +20,7 @@ Or one origin at a time:
 | Deep Sea | — | [deep-sea.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/deep-sea.zip) (28 KB) |
 | Doppelganger | Clones | [doppelganger.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/doppelganger.zip) (31 KB) |
 | Hexbound | Pehkui | [hexbound.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hexbound.zip) (66 KB) |
-| Hollow Keeper | Pehkui | [hollow-keeper.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hollow-keeper.zip) (112 KB) |
+| Hollow Keeper | Pehkui | [hollow-keeper.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hollow-keeper.zip) (113 KB) |
 | Necromancer | — | [necromancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/necromancer.zip) (51 KB) |
 | Plantera | Origins Legacy: Classes | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (61 KB) |
 | Shapeshifter | Pehkui | [shapeshifter.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/shapeshifter.zip) (68 KB) |
