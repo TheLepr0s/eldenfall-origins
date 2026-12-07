@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (6907 KB): all 14 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (6908 KB): all 14 origin datapacks, every mod they
 need, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -25,7 +25,7 @@ Or one origin at a time:
 | Plantera | Origins Legacy: Classes | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (526 KB) |
 | Shapeshifter | Pehkui | [shapeshifter.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/shapeshifter.zip) (68 KB) |
 | Trickster | — | [trickster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/trickster.zip) (27 KB) |
-| Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (53 KB) |
+| Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (54 KB) |
 
 ## Mods
 
