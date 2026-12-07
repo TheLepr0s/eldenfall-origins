@@ -1,11 +1,11 @@
 # Eldenfall Origins
 
-13 custom origins for **Origins: Legacy** on **Minecraft 1.21.1 (Fabric)**, made for the Eldenfall modpack.
+14 custom origins for **Origins: Legacy** on **Minecraft 1.21.1 (Fabric)**, made for the Eldenfall modpack.
 Every ability, cooldown and damage number is in the wiki: https://claude.ai/artifact/XfbZmXBRpogvgvLEQ3AhWa
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (6866 KB): all 13 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (6890 KB): all 14 origin datapacks, every mod they
 need, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -25,6 +25,7 @@ Or one origin at a time:
 | Plantera | Origins Legacy: Classes | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (526 KB) |
 | Shapeshifter | Pehkui | [shapeshifter.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/shapeshifter.zip) (68 KB) |
 | Trickster | — | [trickster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/trickster.zip) (27 KB) |
+| Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (37 KB) |
 
 ## Mods
 
