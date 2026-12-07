@@ -12,7 +12,7 @@ Or one origin at a time:
 
 | Origin | Also needs | Download |
 |---|---|---|
-| Armsmaster | — | [armsmaster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/armsmaster.zip) (136 KB) |
+| Armsmaster | — | [armsmaster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/armsmaster.zip) (135 KB) |
 | Bloodweaver | Pehkui | [bloodweaver.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/bloodweaver.zip) (53 KB) |
 | Cave Terror | — | [cave-terror.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/cave-terror.zip) (54 KB) |
 | Chronomancer | — | [chronomancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/chronomancer.zip) (58 KB) |
