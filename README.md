@@ -14,7 +14,7 @@ Or one origin at a time:
 |---|---|---|
 | Armsmaster | — | [armsmaster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/armsmaster.zip) (161 KB) |
 | Bloodweaver | Pehkui | [bloodweaver.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/bloodweaver.zip) (54 KB) |
-| Cave Terror | — | [cave-terror.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/cave-terror.zip) (74 KB) |
+| Cave Terror | — | [cave-terror.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/cave-terror.zip) (73 KB) |
 | Chronomancer | — | [chronomancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/chronomancer.zip) (73 KB) |
 | Colour Fanatic | Pehkui | [colour-fanatic.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/colour-fanatic.zip) (49 KB) |
 | Deep Sea | — | [deep-sea.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/deep-sea.zip) (28 KB) |
