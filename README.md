@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (6996 KB): all 16 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7004 KB): all 16 origin datapacks, every mod they
 need, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -26,7 +26,7 @@ Or one origin at a time:
 | Shapeshifter | Pehkui | [shapeshifter.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/shapeshifter.zip) (69 KB) |
 | Trickster | — | [trickster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/trickster.zip) (31 KB) |
 | Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (58 KB) |
-| Herald | — | [herald.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/herald.zip) (37 KB) |
+| Herald | — | [herald.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/herald.zip) (48 KB) |
 | Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (155 KB) |
 
 ## Mods
