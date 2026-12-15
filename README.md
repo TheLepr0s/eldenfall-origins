@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7031 KB): all 16 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7032 KB): all 16 origin datapacks, every mod they
 need, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -28,7 +28,7 @@ Or one origin at a time:
 | Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (59 KB) |
 | Herald | — | [herald.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/herald.zip) (48 KB) |
 | Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (155 KB) |
-| Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (33 KB) |
+| Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (35 KB) |
 
 ## Mods
 
