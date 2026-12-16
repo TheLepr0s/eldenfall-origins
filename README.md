@@ -29,7 +29,7 @@ Or one origin at a time:
 | Herald | — | [herald.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/herald.zip) (48 KB) |
 | Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (155 KB) |
 | Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (37 KB) |
-| Watcher | — | [watcher.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/watcher.zip) (28 KB) |
+| Watcher | Clones | [watcher.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/watcher.zip) (28 KB) |
 
 ## Mods
 
