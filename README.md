@@ -5,17 +5,17 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7074 KB): all 16 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7075 KB): all 16 origin datapacks, every mod they
 need, the Fabric installer and install notes.
 
 Or one origin at a time:
 
 | Origin | Also needs | Download |
 |---|---|---|
-| Armsmaster | — | [armsmaster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/armsmaster.zip) (163 KB) |
+| Armsmaster | — | [armsmaster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/armsmaster.zip) (162 KB) |
 | Bloodweaver | Pehkui | [bloodweaver.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/bloodweaver.zip) (56 KB) |
 | Cave Terror | — | [cave-terror.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/cave-terror.zip) (87 KB) |
-| Chronomancer | — | [chronomancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/chronomancer.zip) (74 KB) |
+| Chronomancer | — | [chronomancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/chronomancer.zip) (75 KB) |
 | Colour Fanatic | Pehkui | [colour-fanatic.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/colour-fanatic.zip) (50 KB) |
 | Deep Sea | — | [deep-sea.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/deep-sea.zip) (29 KB) |
 | Doppelganger | Clones | [doppelganger.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/doppelganger.zip) (37 KB) |
