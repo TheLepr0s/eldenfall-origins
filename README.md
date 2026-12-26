@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7093 KB): all 18 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7160 KB): all 18 origin datapacks, every mod they
 need, the ability bar pictures, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -19,7 +19,7 @@ Or one origin at a time:
 | Colour Fanatic | Pehkui | [colour-fanatic.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/colour-fanatic.zip) (50 KB) |
 | Deep Sea | — | [deep-sea.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/deep-sea.zip) (29 KB) |
 | Doppelganger | Clones | [doppelganger.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/doppelganger.zip) (37 KB) |
-| Hexbound | Pehkui | [hexbound.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hexbound.zip) (93 KB) |
+| Hexbound | Pehkui | [hexbound.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hexbound.zip) (95 KB) |
 | Hollow Keeper | Pehkui | [hollow-keeper.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hollow-keeper.zip) (109 KB) |
 | Necromancer | Clones | [necromancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/necromancer.zip) (75 KB) |
 | Plantera | — | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (528 KB) |
@@ -27,7 +27,7 @@ Or one origin at a time:
 | Trickster | — | [trickster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/trickster.zip) (31 KB) |
 | Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (61 KB) |
 | Herald | — | [herald.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/herald.zip) (48 KB) |
-| Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (157 KB) |
+| Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (253 KB) |
 | Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (37 KB) |
 | Watcher | Clones, Pehkui | [watcher.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/watcher.zip) (55 KB) |
 
