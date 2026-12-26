@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7160 KB): all 18 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7236 KB): all 18 origin datapacks, every mod they
 need, the ability bar pictures, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -27,7 +27,7 @@ Or one origin at a time:
 | Trickster | — | [trickster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/trickster.zip) (31 KB) |
 | Weather Report | — | [weather-report.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/weather-report.zip) (61 KB) |
 | Herald | — | [herald.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/herald.zip) (48 KB) |
-| Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (253 KB) |
+| Runewright | — | [runewright.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/runewright.zip) (364 KB) |
 | Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (37 KB) |
 | Watcher | Clones, Pehkui | [watcher.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/watcher.zip) (55 KB) |
 
