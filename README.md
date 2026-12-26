@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7080 KB): all 16 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7078 KB): all 16 origin datapacks, every mod they
 need, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -14,13 +14,13 @@ Or one origin at a time:
 |---|---|---|
 | Armsmaster | — | [armsmaster.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/armsmaster.zip) (163 KB) |
 | Bloodweaver | Pehkui | [bloodweaver.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/bloodweaver.zip) (56 KB) |
-| Cave Terror | — | [cave-terror.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/cave-terror.zip) (88 KB) |
+| Cave Terror | — | [cave-terror.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/cave-terror.zip) (83 KB) |
 | Chronomancer | — | [chronomancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/chronomancer.zip) (75 KB) |
 | Colour Fanatic | Pehkui | [colour-fanatic.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/colour-fanatic.zip) (50 KB) |
 | Deep Sea | — | [deep-sea.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/deep-sea.zip) (29 KB) |
 | Doppelganger | Clones | [doppelganger.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/doppelganger.zip) (37 KB) |
 | Hexbound | Pehkui | [hexbound.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hexbound.zip) (93 KB) |
-| Hollow Keeper | Pehkui | [hollow-keeper.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hollow-keeper.zip) (108 KB) |
+| Hollow Keeper | Pehkui | [hollow-keeper.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/hollow-keeper.zip) (109 KB) |
 | Necromancer | Clones | [necromancer.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/necromancer.zip) (75 KB) |
 | Plantera | — | [plantera.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/plantera.zip) (528 KB) |
 | Shapeshifter | Pehkui | [shapeshifter.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/shapeshifter.zip) (72 KB) |
