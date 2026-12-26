@@ -1,12 +1,12 @@
 # Eldenfall Origins
 
-16 custom origins for **Origins: Legacy** on **Minecraft 1.21.1 (Fabric)**, made for the Eldenfall modpack.
+18 custom origins for **Origins: Legacy** on **Minecraft 1.21.1 (Fabric)**, made for the Eldenfall modpack.
 Every ability, cooldown and damage number is in the wiki: https://claude.ai/artifact/XfbZmXBRpogvgvLEQ3AhWa
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7079 KB): all 16 origin datapacks, every mod they
-need, the Fabric installer and install notes.
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7094 KB): all 18 origin datapacks, every mod they
+need, the ability bar pictures, the Fabric installer and install notes.
 
 Or one origin at a time:
 
@@ -31,6 +31,8 @@ Or one origin at a time:
 | Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (37 KB) |
 | Watcher | Clones, Pehkui | [watcher.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/watcher.zip) (55 KB) |
 
+**Everyone who plays also needs the bar pictures:** [Eldenfall Origin Bars.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/Eldenfall%20Origin%20Bars.zip) (19 KB), a resource pack.
+
 ## Mods
 
 All for Minecraft 1.21.1, Fabric Loader 0.20.1 or newer. Each licence is inside its jar.
@@ -53,7 +55,9 @@ Entity Attributes, so there's nothing else to get.
 2. Put the mods into that profile's `mods` folder. Playing the Eldenfall modpack? It already has Fabric API, Origins: Legacy and
    Pehkui: only add Clones.
 3. Put the origin zips, still zipped, into your world's `datapacks` folder (`saves/<world>/datapacks`).
-4. Close and reopen the world, then pick your origin with an Orb of Origin.
+4. Every player: put `Eldenfall Origin Bars.zip` into the profile's `resourcepacks` folder and turn it on in Options > Resource Packs. Without it
+   some ability bars show as purple and black squares (the abilities still work).
+5. Close and reopen the world, then pick your origin with an Orb of Origin.
 
 ## Notices
 
