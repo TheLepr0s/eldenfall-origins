@@ -5,7 +5,7 @@ Every ability, cooldown and damage number is in the wiki: https://claude.ai/arti
 
 ## Download
 
-**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7094 KB): all 18 origin datapacks, every mod they
+**[⬇ Download everything](https://github.com/TheLepr0s/eldenfall-origins/raw/main/eldenfall-everything.zip)** (7093 KB): all 18 origin datapacks, every mod they
 need, the ability bar pictures, the Fabric installer and install notes.
 
 Or one origin at a time:
@@ -31,7 +31,7 @@ Or one origin at a time:
 | Lodestone | — | [lodestone.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/lodestone.zip) (37 KB) |
 | Watcher | Clones, Pehkui | [watcher.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/watcher.zip) (55 KB) |
 
-**Everyone who plays also needs the bar pictures:** [Eldenfall Origin Bars.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/Eldenfall%20Origin%20Bars.zip) (19 KB), a resource pack.
+**Everyone who plays also needs the bar pictures:** [Eldenfall Origin Bars.zip](https://github.com/TheLepr0s/eldenfall-origins/raw/main/Eldenfall%20Origin%20Bars.zip) (18 KB), a resource pack.
 
 ## Mods
 
